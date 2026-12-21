@@ -1,0 +1,55 @@
+@import url(reset.css);
+@import url(style.css);
+
+@font-face {
+    font-family: 'Larsseit';
+    src: url('../fonts/Larsseit-Regular.woff2') format('woff2'),
+        url('../fonts/Larsseit-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Larsseit';
+    src: url('../fonts/Larsseit-Medium.woff2') format('woff2'),
+        url('../fonts/Larsseit-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Larsseit';
+    src: url('../fonts/Larsseit-ExtraBold.woff2') format('woff2'),
+        url('../fonts/Larsseit-ExtraBold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    font-family: "Larsseit";
+    font-weight: 400;
+    font-size: 24px;
+    background: var(--colorWhite);
+    color: var(--fontColor);
+}
+
+.wrapper {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    max-width: 1470px;
+    
+}
+.main {
+    flex: 1 1 auto;
+}
+
+.container {
+    max-width: 1130px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin: 0 auto;
+}
