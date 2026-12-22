@@ -261,7 +261,7 @@ header{
 .why__container {
     display: flex;
     justify-content: space-between;
-    @media (width < 850px) {
+    @media (width < 1000px) {
         flex-direction: column-reverse;
         align-items: center;
         justify-content: center;
@@ -309,7 +309,7 @@ header{
     max-width: 525px;
     max-height: 604px;
     object-fit: cover; 
-    @media (width < 850px) {
+    @media (width < 1000px) {
         transform: translateX(0);
     }
 }
