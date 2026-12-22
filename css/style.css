@@ -250,3 +250,66 @@ header{
         z-index: 0;
     }
 }
+
+/* section WHY */
+
+.main__why {
+    overflow: hidden;
+    background-color: var(--accent);
+}
+
+.why__container {
+    display: flex;
+    justify-content: space-between;
+    @media (width < 850px) {
+        flex-direction: column-reverse;
+        align-items: center;
+        justify-content: center;
+        padding-top: 20px;
+    }
+     @media (width < 530px) {
+          padding-top: 0;
+    }
+}
+
+.why__content {
+    padding-top: clamp(50px, 15vw, 150px);
+    padding-bottom: clamp(50px, 10vw, 95px);
+    max-width: 555px;
+    
+}
+
+.why__title {
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 65%;
+    letter-spacing: -0.01em;
+    color: var(--colorWhite);
+}
+
+.why__title:not(:last-child){
+    margin-bottom: 70px;
+}
+
+.why__text {
+    line-height: 125%;
+    color: var(--colorWhite);
+    span{
+        font-weight: 500;
+        font-size: 24px;
+    }
+    p{
+        font-weight: 400;
+        font-size: 20px;
+    }
+}
+
+.why__image {
+    transform: translateX(170px);
+    max-width: 525px;
+    max-height: 604px;
+    object-fit: cover; 
+    @media (width < 850px) {
+        transform: translateX(0);
+    }
+}
