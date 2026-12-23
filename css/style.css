@@ -342,7 +342,7 @@ header{
 .about-us__subtitle {
     position: absolute;
     top: 0;
-    left: 0;
+    left: 10px;
     font-weight: 400;
     font-size: 16px;
     line-height: 120%;
