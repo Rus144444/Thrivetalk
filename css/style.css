@@ -371,7 +371,7 @@ header{
 /* section PUMPING */
 
 .pumping {
-    margin-bottom: 120px;
+    margin-bottom: clamp(60px, 12vw, 120px);
 }
 
 .pumping__container {
@@ -388,24 +388,77 @@ header{
 .pumping__item{
     height: 360px;
     display: flex;
-    padding-top: 72px;
-    padding-inline: 52px;
+    padding-top: clamp(20px, 7vw, 72px);
+    padding-inline:  clamp(20px, 5vw, 52px);
+    overflow: hidden;
 }
 
 .pumping__item:nth-child(1) {
-    background: #ffe2de;
+    background-color: #ffe2de;
 }
 
 .pumping__item:nth-child(2) {
-    background: #c4e769;
+    background-color: #c4e769;
 }
 
 .pumping__item:nth-child(3) {
-    background: #62d0df;
+    background-color: #62d0df;
 }
 
 .pumping__item:nth-child(4) {
-    background: #0052c1;
+    background-color: #0052c1;
+}
+
+/* section HEALTH */
+
+.health {
+    margin-bottom: 20px;
+}
+
+.health__container { 
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    @media (width < 1000px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    @media (width < 700px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.health__item {
+    height: 480px;
+    display: flex;
+    padding-top: clamp(30px, 10vw, 100px);
+    padding-left: clamp(20px, 7vw, 72px);
+    padding-right: clamp(20px, 6vw, 62px);
+    overflow: hidden;
+}
+
+.health__item:nth-child(1){
+    background-color: #22356F;
+}
+
+.health__item:nth-child(2){
+    background-color: #0052C1;
+}
+
+.health__item:nth-child(3){
+    background-image: url('../img/img-3.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.health__item:nth-child(4){
+    background-color: #62D0DF;
+}
+
+.health__item:nth-child(5){
+    background-color: #DEE1FF;
+}
+
+.health__item:nth-child(6){
+    background-color: #8F00FF;
 }
 
 /* componenty */
