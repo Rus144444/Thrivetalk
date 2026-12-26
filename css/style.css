@@ -506,6 +506,57 @@ header{
     min-width: clamp(200px, 40vw, 300px);
 }
 
+/* section MDD */
+
+.mdd {}
+.mdd__container { 
+    display: flex;
+    @media (width < 940px)  {
+        flex-direction: column;
+    }
+}
+.mdd__media {
+    max-width: 480px;
+    @media (width < 940px)  {
+        align-self: center;
+    }
+    
+}
+.mdd__content { 
+    padding-top: clamp(50px, 8vw, 105px);
+    padding-left: clamp(50px, 8vw, 105px);
+    padding-right: clamp(50px, 10vw, 175px);
+    padding-bottom: clamp(20px, 4vw, 42px);   
+    font-size: 16px;
+     @media (width < 940px)  {
+        align-self: center;
+        padding: 30px 20px;
+    }
+}
+.mdd__title {
+    margin-bottom: clamp(30px, 10vw, 225px);
+    line-height: 65%;
+    letter-spacing: 0.06em;
+}
+.mdd__text {
+    max-width: 675px;
+    margin-bottom: clamp(30px, 10vw, 200px);
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 125%;
+    letter-spacing: -0.01em;
+}
+
+.mdd__text-link{
+    color: #6cd3e1;
+}
+
+.mdd__link {
+    font-weight: 500;
+    line-height: 125%;
+    letter-spacing: 0.1em;
+    color: #fab63e;
+}
 
 /* componenty */
 .title {
