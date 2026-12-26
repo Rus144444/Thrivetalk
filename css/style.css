@@ -512,7 +512,7 @@ header{
 .mdd__container { 
     display: flex;
     @media (width < 940px)  {
-        flex-direction: column;
+        flex-direction: column;   
     }
 }
 .mdd__media {
@@ -520,6 +520,13 @@ header{
     @media (width < 940px)  {
         align-self: center;
     }
+    @media (width < 500px)  {
+        display: none;
+    }
+    
+}
+
+.mdd__media img {
     
 }
 .mdd__content { 
@@ -531,6 +538,9 @@ header{
      @media (width < 940px)  {
         align-self: center;
         padding: 30px 20px;
+    }
+     @media (width < 500px)  {
+        text-align: center;
     }
 }
 .mdd__title {
