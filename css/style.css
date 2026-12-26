@@ -461,6 +461,52 @@ header{
     background-color: #8F00FF;
 }
 
+/* section PLANS */
+
+.plans {}
+.plans__container-inner {
+    max-width: 1260px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin: 0 auto;
+}
+.plans__wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+     @media (width < 1660px)  {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    @media (width < 940px)  {
+        grid-template-columns: 1fr;
+    }
+}
+
+.plans__item { 
+    padding-top: clamp(10px, 5vw, 55px);
+    padding-right: clamp(10px, 7vw, 77px);
+    padding-bottom: clamp(10px, 3vw, 35px);
+    padding-left: clamp(10px, 10vw, 105px);
+
+}
+
+.plans__title {
+    font-size: 28px;
+    letter-spacing: -0.03em;
+}
+
+.plans__title:not(:last-child){
+    margin-bottom: 30px;
+}
+
+.plans__text {
+    font-size: 16px;
+    line-height: 135%;
+    letter-spacing: -0.03em;
+    color: rgba(34, 53, 111, 0.5);
+    min-width: clamp(200px, 40vw, 300px);
+}
+
+
 /* componenty */
 .title {
     font-weight: 500;
