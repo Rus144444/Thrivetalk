@@ -118,7 +118,6 @@ header{
 .header__icon{
     width: 24px;
     height: 24px;    
-
 }
 
 /* main sections HERO */
@@ -267,8 +266,8 @@ header{
         justify-content: center;
         padding-top: 20px;
     }
-     @media (width < 530px) {
-          padding-top: 0;
+    @media (width < 530px) {
+          padding: 0 !important;
     }
 }
 
@@ -276,7 +275,6 @@ header{
     padding-top: clamp(50px, 15vw, 150px);
     padding-bottom: clamp(50px, 10vw, 95px);
     max-width: 555px;
-    
 }
 
 .why__title {
@@ -314,6 +312,16 @@ header{
     }
 }
 
+.why__image img {
+     @media (width < 500px) {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* section ABOUT */
+
 .about-us {
     padding-top: clamp(50px, 15vw, 150px);
     padding-bottom: 25px;
@@ -335,7 +343,6 @@ header{
     align-items: center;
     max-width: 620px;
     margin: 0 auto;
-
 }
 
 .about-us__subtitle {
@@ -463,7 +470,6 @@ header{
 
 /* section PLANS */
 
-.plans {}
 .plans__container-inner {
     max-width: 1260px;
     padding-left: 15px;
@@ -486,7 +492,6 @@ header{
     padding-right: clamp(10px, 7vw, 77px);
     padding-bottom: clamp(10px, 3vw, 35px);
     padding-left: clamp(10px, 10vw, 105px);
-
 }
 
 .plans__title {
@@ -508,7 +513,6 @@ header{
 
 /* section MDD */
 
-.mdd {}
 .mdd__container { 
     display: flex;
     @media (width < 940px)  {
@@ -520,14 +524,14 @@ header{
     @media (width < 940px)  {
         align-self: center;
     }
-    @media (width < 500px)  {
-        display: none;
-    }
-    
 }
 
 .mdd__media img {
-    
+    @media (width < 500px)  {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
 }
 .mdd__content { 
     padding-top: clamp(50px, 8vw, 105px);
@@ -552,13 +556,13 @@ header{
     max-width: 675px;
     margin-bottom: clamp(30px, 10vw, 200px);
     font-weight: 500;
-    font-size: 36px;
+    font-size: clamp(20px, 3vw, 34px);
     line-height: 125%;
     letter-spacing: -0.01em;
 }
 
 .mdd__text-link{
-    color: #6cd3e1;
+    color: var(--accent);
 }
 
 .mdd__link {
@@ -566,6 +570,85 @@ header{
     line-height: 125%;
     letter-spacing: 0.1em;
     color: #fab63e;
+}
+
+/* section CONTACT */
+
+.contact {
+    background-color: var(--fontColor);
+    color: var(--colorWhite);
+}
+.contact__container {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+    @media (width < 940px)  {
+        grid-template-columns:  1fr;
+    }
+}
+.contact__content {
+    padding-top: 103px;
+    padding-left: clamp(20px, 10vw, 180px);
+     @media (width < 940px)  {
+         place-self: center;
+    }
+    @media (width < 500px) {
+        padding: 40px 15px;
+    }
+}
+.contact__subtitle { 
+    font-size: 16px;
+    line-height: 65%;
+    letter-spacing: 0.06em;
+}
+
+.contact__subtitle:not(:last-child){
+    margin-bottom: clamp(40px, 15vw, 230px);
+}
+
+.contact__title {
+    font-weight: 500;
+    font-size: clamp( 30px, 6vw ,64px);
+    line-height: 125%;
+    letter-spacing: -0.01em;
+}
+
+.contact__title:not(:last-child){
+    margin-bottom: clamp(30px, 6vw, 75px);
+}
+
+.contact__text {
+    font-size: clamp( 20px, 3vw, 34px);
+    line-height: 125%;
+    letter-spacing: -0.01em;
+    max-width: 580px;
+
+}
+
+.contact__text:not(:last-child){
+    margin-bottom: clamp(30px, 6vw, 75px);
+}
+
+.contact__link {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+}
+.contact__media { 
+    max-width: 480px;
+    @media (width < 940px)  {
+         place-self: center;
+    }
+}
+
+.contact__media img {
+    @media (width < 500px) {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
 }
 
 /* componenty */
